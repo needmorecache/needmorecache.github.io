@@ -58,8 +58,8 @@
 <div class="container">
   <header>
     <h1>Privacy Policy</h1>
-    <p class="subtitle" id="updated-en">Last updated: December 7, 2026</p>
-    <p class="subtitle hidden" id="updated-ko">최종 수정: 2026년 12월 7일</p>
+    <p class="subtitle" id="updated-en">Last updated: December 25, 2026</p>
+    <p class="subtitle hidden" id="updated-ko">최종 수정: 2026년 12월 25일</p>
     <div class="lang-toggle">
       <button class="lang-btn active" onclick="setLang('en')">English</button>
       <button class="lang-btn" onclick="setLang('ko')">한국어</button>
@@ -92,6 +92,7 @@
         <li>Replay snippets (game move sequences for the Blind mode replay feature — retained for up to 90 days)</li>
         <li>Records of individual games you finish (mode, score, combo, duration, move and board records including the time between moves, platform and app version) — used to verify scores, keep rankings fair and show ranking replays (see the next item). Each game record is retained for up to 30 days (up to 400 days for games that used purchased items or set a personal best); totals derived from them (such as games played and best records) are kept until you delete your account.</li>
         <li>Ranking replays: the rankings have an all-time board, a monthly season board (a new season starts on the 1st of each month, UTC) and a rookie board (your first 30 days after joining; Merge Run has no rookie board). When a Combo, Blind, Blitz, Drop or Merge Run game is your best score or best combo on one of these boards, anyone viewing the rankings can watch it as a replay, together with your display name, country and score that the rankings already show. Its record (your moves or drops, the tiles, pieces and boards that appeared and the time between moves) is kept while it is your all-time best, until 30 days after the season ends for a season board, until your rookie period ends for the rookie board, and permanently if it finished in the top 50 of a monthly season. After that it follows the retention above, counted from the day you played it. Replays are on by default. You can turn them off in Settings: other players then cannot watch any of your games, and the records are kept as above so that your replays come back if you turn them on again.</li>
+        <li>Reward checks: so that a game copied from a replay cannot earn in-app rewards, we turn the start of a game (the starting board and the first 30 moves, or the first 30 drops) into a one-way code. We store it with the mode, the dates, and one-way codes made from your account ID and the game's ID. This record does not contain your account ID itself, it is not used for advertising, and it is kept after you delete your account (see section 5).</li>
       </ul>
 
       <h2 style="font-size:0.95rem; border:none; padding:0; margin-bottom:0.5rem; margin-top:1rem;">2-3. Automatically collected data</h2>
@@ -110,6 +111,7 @@
         <li>To let other players watch replays of top-ranked games (you can turn this off in Settings)</li>
         <li>To improve the app (crash and stability analysis, usage statistics)</li>
         <li>To restore guest accounts and keep rankings fair (preventing one device from creating many accounts)</li>
+        <li>To keep copied games from earning in-app rewards</li>
         <li>To show ads, including rewarded ads that you choose to watch in exchange for an in-app benefit</li>
         <li>We do <strong>not</strong> sell your data, and we do not share your account information or game records with advertisers</li>
       </ul>
@@ -132,10 +134,10 @@
       <p>You can delete your account and all associated data at any time:</p>
       <ul>
         <li>Open the app → <strong>Settings → Data → Delete Account</strong></li>
-        <li>This permanently deletes your Firebase Auth account, all cloud records (rankings, profile), and local device data.</li>
+        <li>This permanently deletes your Firebase Auth account, all cloud records (rankings, profile) except those listed below, and local device data.</li>
       </ul>
       <p>Replay snippets are automatically deleted after 90 days. Ranking replay records are kept as described in section 2-2 and then follow the game record retention; deleting your account deletes them immediately. Anonymous accounts not linked to Google or Apple are deleted along with their data when you use the in-app delete function.</p>
-      <p>One exception: the one-way hash of a guest device identifier is kept after account deletion, with no link to your account, to stop one device from creating many ranking accounts (see section 2).</p>
+      <p>Some records are kept after account deletion, without your account ID: the one-way hash of a guest device identifier, to stop one device from creating many ranking accounts, and the reward check codes, so that a copied game cannot earn in-app rewards (see section 2).</p>
     </section>
 
     <section>
@@ -181,6 +183,7 @@
         <li>리플레이 스니펫 (Blind 모드 리플레이용 게임 수 시퀀스 — 최대 90일 보관)</li>
         <li>끝낸 판의 기록 (모드, 점수, 콤보, 플레이 시간, 수 사이 간격을 포함한 수·보드 기록, 플랫폼·앱 버전) — 점수 검증, 공정한 랭킹 유지, 랭킹 리플레이(다음 항목)용. 판별 기록은 최대 30일 보관하며(구매한 아이템을 썼거나 최고 기록을 세운 판은 최대 400일), 이를 합산한 통계(플레이 수·최고 기록 등)는 계정을 삭제할 때까지 보관합니다.</li>
         <li>랭킹 리플레이: 랭킹에는 올타임 보드, 월간 시즌 보드(매달 1일 UTC 에 새 시즌), 신규 보드(가입 후 30일, Merge Run 은 신규 보드 없음)가 있습니다. Combo·Blind·Blitz·Drop·Merge Run 판이 이 보드 중 하나에서 최고 점수나 최고 콤보가 되면, 랭킹을 보는 누구나 그 판을 리플레이로 볼 수 있습니다. 함께 보이는 것은 랭킹에 이미 보이는 표시 이름·국가·점수입니다. 그 판의 기록(둔 수나 떨어뜨린 위치, 나온 타일·조각·판, 수 사이 간격)은 올타임 최고 기록인 동안, 시즌 보드는 시즌이 끝나고 30일까지, 신규 보드는 신규 기간이 끝날 때까지 보관하며, 월간 시즌 상위 50위 안에 든 판은 계속 보관합니다. 그 뒤에는 위의 보관 기간을 따르며, 기간은 그 판을 둔 날부터 셉니다. 리플레이는 기본으로 켜져 있고 설정에서 끌 수 있습니다. 끄면 다른 사람이 내 판을 볼 수 없고, 기록은 위와 같이 보관해 다시 켜면 리플레이가 바로 다시 보입니다.</li>
+        <li>보상 확인: 리플레이를 베낀 판이 앱 내 보상을 받지 못하도록, 판의 앞부분(시작 판과 처음 30수, 또는 처음 30번의 드롭)을 되돌릴 수 없는 코드로 바꿔 모드, 날짜, 그리고 계정 ID 와 판 번호로 만든 되돌릴 수 없는 코드와 함께 저장합니다. 이 기록에 계정 ID 자체는 들어 있지 않고, 광고에 쓰지 않으며, 계정을 삭제한 뒤에도 보관합니다(5항 참고).</li>
       </ul>
 
       <h2 style="font-size:0.95rem; border:none; padding:0; margin-bottom:0.5rem; margin-top:1rem;">2-3. 자동 수집 정보</h2>
@@ -199,6 +202,7 @@
         <li>랭킹 상위 판을 다른 사람이 리플레이로 볼 수 있게 함 (설정에서 끌 수 있음)</li>
         <li>앱 개선 (충돌 및 안정성 분석, 사용 통계)</li>
         <li>게스트 계정 복구와 공정한 랭킹 유지 (한 기기가 계정을 여러 개 만드는 것 방지)</li>
+        <li>베낀 판이 앱 내 보상을 받는 것 방지</li>
         <li>광고 표시 (앱 내 혜택을 받기 위해 직접 선택해 시청하는 보상형 광고 포함)</li>
         <li>수집한 정보를 <strong>판매하지 않으며</strong>, 계정 정보와 게임 기록을 광고주와 공유하지 않습니다.</li>
       </ul>
@@ -221,10 +225,10 @@
       <p>언제든지 계정과 관련 데이터를 삭제할 수 있습니다:</p>
       <ul>
         <li>앱 열기 → <strong>설정 → 데이터 → 계정 삭제</strong></li>
-        <li>Firebase Auth 계정, 모든 클라우드 기록(랭킹, 프로필), 기기 내 로컬 데이터가 영구 삭제됩니다.</li>
+        <li>Firebase Auth 계정, 모든 클라우드 기록(랭킹, 프로필. 아래에 적은 예외 제외), 기기 내 로컬 데이터가 영구 삭제됩니다.</li>
       </ul>
       <p>리플레이 스니펫은 90일 후 자동 삭제됩니다. 랭킹 리플레이 기록은 2-2항에 적은 동안 보관되고 그 뒤에는 판별 기록 보관 기간을 따르며, 계정을 삭제하면 바로 삭제됩니다. Google/Apple 계정 연동 없이 익명으로만 사용한 계정은 앱 내 삭제 기능 사용 시 함께 삭제됩니다.</p>
-      <p>예외: 게스트 기기 식별자의 해시값은 한 기기가 랭킹 계정을 여러 개 만들지 못하도록 계정 삭제 뒤에도 계정과의 연결 없이 보관됩니다(2항 참고).</p>
+      <p>예외: 다음 기록은 계정 삭제 뒤에도 계정 ID 없이 보관됩니다. 한 기기가 랭킹 계정을 여러 개 만들지 못하도록 하는 게스트 기기 식별자의 해시값과, 베낀 판이 앱 내 보상을 받지 못하도록 하는 보상 확인 코드입니다(2항 참고).</p>
     </section>
 
     <section>
